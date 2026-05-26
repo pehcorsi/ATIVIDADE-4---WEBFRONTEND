@@ -1,0 +1,11 @@
+{
+  "/api": {
+    "target": "https://two0261-frontend.onrender.com",
+    "secure": true,
+    "pathRewrite": {
+      "^/api": ""
+    },
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
